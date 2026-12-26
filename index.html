@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Math Practice for Kids — times tables and sums</title>
+<meta name="description" content="Free maths practice for children: addition, subtraction, times tables and division in three levels, with an on-screen number pad, streaks, a 60-second sprint and a report of the facts to practise again.">
+<link rel="stylesheet" href="styles.css"></head>
+<body>
+<header class="top"><h1>Math Practice</h1><p>Sums and times tables, one at a time</p></header>
+<main>
+<section class="card" id="setup">
+  <h2>Choose your practice</h2>
+  <div class="ops"><label><input type="checkbox" name="op" value="add" checked> Add +</label><label><input type="checkbox" name="op" value="sub"> Subtract −</label><label><input type="checkbox" name="op" value="mul"> Multiply ×</label><label><input type="checkbox" name="op" value="div"> Divide ÷</label></div>
+  <div class="row">
+    <label class="field">Level<select id="level"><option value="1">1 · up to 10</option><option value="2">2 · up to 20</option><option value="3">3 · up to 100</option></select></label>
+    <label class="field">Times table<select id="table"><option value="">Mixed</option></select></label>
+    <label class="field">Mode<select id="mode"><option value="10">10 questions</option><option value="20">20 questions</option><option value="sprint">60-second sprint</option></select></label>
+  </div>
+  <button class="primary" id="start" type="button">Start</button>
+  <p class="note" id="hist"></p>
+</section>
+<section class="card" id="play" hidden>
+  <div class="hud"><span id="count"></span><span id="streak">🔥 0</span><span id="timer"></span></div>
+  <div class="bar"><i id="prog"></i></div>
+  <div id="q" aria-live="polite"></div>
+  <form id="f"><input id="ans" inputmode="numeric" autocomplete="off" aria-label="Your answer"></form>
+  <p id="fb" aria-live="polite"></p>
+  <div class="keys" id="keys"></div>
+  <div class="row" style="justify-content:center"><button type="button" id="stop">Finish now</button></div>
+</section>
+<section class="card" id="done" hidden>
+  <h2 id="res"></h2><p id="resText"></p><div id="wrongBox"></div>
+  <div class="row"><button class="primary" id="again" type="button">Play again</button><button type="button" id="redo">Practise my mistakes</button><button type="button" id="menu">Change practice</button></div>
+</section>
+</main>
+<footer class="note">Built by Faijas Thacharakkal · <a href="https://github.com/itsmefaijas/math-practice-kids">Source on GitHub</a> · MIT · Nothing leaves this device.</footer>
+<script src="math.js"></script><script src="app.js"></script>
+</body></html>
