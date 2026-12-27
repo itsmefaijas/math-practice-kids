@@ -16,16 +16,22 @@
 <header class="top"><h1>Math Practice</h1><p>Sums and times tables, one at a time</p></header>
 <main>
 <section class="card" id="setup">
+  <div class="row"><label class="field">Who is practising?<select id="kid"></select></label><button id="addKid" type="button">Add a child</button></div>
   <h2>Choose your practice</h2>
   <div class="ops"><label><input type="checkbox" name="op" value="add" checked> Add +</label><label><input type="checkbox" name="op" value="sub"> Subtract −</label><label><input type="checkbox" name="op" value="mul"> Multiply ×</label><label><input type="checkbox" name="op" value="div"> Divide ÷</label></div>
   <div class="row">
     <label class="field">Level<select id="level"><option value="1">1 · up to 10</option><option value="2">2 · up to 20</option><option value="3">3 · up to 100</option></select></label>
     <label class="field">Times table<select id="table"><option value="">Mixed</option></select></label>
     <label class="field">Mode<select id="mode"><option value="10">10 questions</option><option value="20">20 questions</option><option value="sprint">60-second sprint</option></select></label>
+    <label class="field">Question style<select id="style"><option value="plain">3 + 4 = ?</option><option value="missing">Missing number: 3 + ? = 7</option><option value="story">Story questions</option><option value="mix">A mix of all three</option></select></label>
+    <label class="field">Numbers<select id="script"><option value="">1 2 3</option><option value="ar">١ ٢ ٣ (Arabic)</option><option value="ml">൧ ൨ ൩ (Malayalam)</option></select></label>
   </div>
+  <div class="row"><label class="field"><span><input id="focus" type="checkbox" checked> Bring back facts I got wrong before</span></label><label class="field"><span><input id="speak" type="checkbox"> Read questions aloud</span></label><button id="print" type="button">Print a worksheet</button></div>
   <button class="primary" id="start" type="button">Start</button>
   <p class="note" id="hist"></p>
+  <div class="chart" id="chart" aria-label="Recent scores"></div>
 </section>
+<section class="card" id="mastery"><h2>Times tables I know</h2><p class="note">Green squares are facts answered right, red ones need more practice, grey ones are not tried yet.</p><div class="grid12" id="grid12"></div><h3>Facts to practise</h3><ul id="weakList" class="weak"></ul></section>
 <section class="card" id="play" hidden>
   <div class="hud"><span id="count"></span><span id="streak">🔥 0</span><span id="timer"></span></div>
   <div class="bar"><i id="prog"></i></div>
@@ -40,6 +46,7 @@
   <div class="row"><button class="primary" id="again" type="button">Play again</button><button type="button" id="redo">Practise my mistakes</button><button type="button" id="menu">Change practice</button></div>
 </section>
 </main>
+<div id="sheet" class="sheet" aria-hidden="true"></div>
 <footer class="note">Built by Faijas Thacharakkal · <a href="https://github.com/itsmefaijas/math-practice-kids">Source on GitHub</a> · MIT · Nothing leaves this device. · <a href="https://github.com/itsmefaijas">More projects</a></footer>
 <script src="math.js"></script><script src="app.js"></script>
 </body></html>

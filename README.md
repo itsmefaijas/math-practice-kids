@@ -12,6 +12,12 @@ Friendly maths practice for children: addition, subtraction, multiplication and 
 - Number pad for tablets, keyboard entry for computers
 - Result with stars, best streak and average time per question
 - "Practise my mistakes" replays only the questions that were wrong
+- Question styles: plain sums, missing numbers (7 + ? = 12), short story questions, or a mix
+- Facts a child got wrong come back in later games until they are learned
+- A 12 × 12 times-table map in green, yellow and red, plus a list of the facts to practise
+- Separate progress for each child on the same device, and a chart of recent scores
+- Numbers in 1 2 3, Arabic ١ ٢ ٣ or Malayalam ൧ ൨ ൩; questions can be read aloud
+- Print a 20-question worksheet with an answer key
 - Recent results are kept on this device only
 
 ## Run locally
