@@ -26,4 +26,4 @@ Open `index.html`. Tests: `node --test`.
 
 ## License
 
-MIT © Faijas Thacharakkal
+MIT © Faijas · AutoTechServe
